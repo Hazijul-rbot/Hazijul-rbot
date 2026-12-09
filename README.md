@@ -41,7 +41,7 @@
 <td align="center" width="33%">
 <img src="assets/pcb.svg" width="90"/>
 <br/><br/>
-<a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Rocket Avionics<br/>Flight Controller PCB</b></a>
+<a href="https://github.com/Hazijul-rbot/Flight_Controller_PCB"><b>Rocket Avionics<br/>Flight Controller PCB</b></a>
 <br/><br/>
 <sub>High-g ESP32 PCB with IMU, GPS, barometer and LoRa telemetry</sub>
 <br/><br/>
