@@ -25,7 +25,7 @@
 <table align="center">
 <tr>
 
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <img src="assets/arm.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Autonomous Robotic<br/>Mobile Manipulator</b></a>
@@ -40,14 +40,14 @@
 <img src="https://img.shields.io/badge/Fusion_360-FF6B00?style=flat-square&logo=autodesk&logoColor=white"/>
 </td>
 
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <img src="assets/pcb.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/Flight_Controller_PCB"><b>Rocket Avionics<br/>Flight Controller PCB</b></a>
 <br/>
 <img src="https://img.shields.io/badge/Status-Completed-2EA043?style=flat-square"/>
 <br/><br/>
-<sub>High-g ESP32 PCB with IMU, GPS, barometer and LoRa telemetry</sub>
+<sub>High-g ESP32 PCB with IMU, GPS, baro and LoRa</sub>
 <br/><br/>
 <img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&logo=kicad&logoColor=white"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
@@ -55,7 +55,7 @@
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
 </td>
 
-<td align="center" width="33%">
+<td align="center" valign="top" width="33%">
 <img src="assets/quad.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Custom Autonomous<br/>RC Quadcopter</b></a>
