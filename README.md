@@ -29,6 +29,8 @@
 <img src="assets/arm.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Autonomous Robotic<br/>Mobile Manipulator</b></a>
+<br/>
+<img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square"/>
 <br/><br/>
 <sub>5-DOF arm, obstacle avoidance and pick-and-place</sub>
 <br/><br/>
@@ -42,6 +44,8 @@
 <img src="assets/pcb.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/Flight_Controller_PCB"><b>Rocket Avionics<br/>Flight Controller PCB</b></a>
+<br/>
+<img src="https://img.shields.io/badge/Status-Completed-2EA043?style=flat-square"/>
 <br/><br/>
 <sub>High-g ESP32 PCB with IMU, GPS, barometer and LoRa telemetry</sub>
 <br/><br/>
@@ -55,6 +59,8 @@
 <img src="assets/quad.svg" width="90"/>
 <br/><br/>
 <a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Custom Autonomous<br/>RC Quadcopter</b></a>
+<br/>
+<img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square"/>
 <br/><br/>
 <sub>Custom 2.4 GHz TX/RX, PID tuning and MAVLink telemetry</sub>
 <br/><br/>
