@@ -58,7 +58,7 @@
 <td align="center" valign="top" width="33%">
 <img src="assets/quad.svg" width="90"/>
 <br/><br/>
-<a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Custom Autonomous<br/>RC Quadcopter</b></a>
+<a href="https://github.com/Hazijul-rbot/Custom-Autonomous-RC-Quadcopter"><b>Custom Autonomous<br/>RC Quadcopter</b></a>
 <br/>
 <img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square"/>
 <br/><br/>
