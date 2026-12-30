@@ -28,7 +28,7 @@
 <td align="center" valign="top" width="33%">
 <img src="assets/arm.svg" width="90"/>
 <br/><br/>
-<a href="https://github.com/Hazijul-rbot/REPO-NAME"><b>Autonomous Robotic<br/>Mobile Manipulator</b></a>
+<a href="https://github.com/Hazijul-rbot/autonomous-mobile-manipulator"><b>Autonomous Robotic<br/>Mobile Manipulator</b></a>
 <br/>
 <img src="https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square"/>
 <br/><br/>
